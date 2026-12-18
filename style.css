@@ -654,3 +654,63 @@ textarea:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+.my-projects {
+  background-color: #e8eee1;
+}
+
+.my-projects .container1 {
+  display: grid;
+  width: min(1120px, calc(100% - 64px));
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(36px, 7vw, 88px);
+  margin-inline: auto;
+}
+
+.section-headings1 h2 {
+  margin-bottom: 20px;
+  font-family: var(--font-heading);
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 600;
+  letter-spacing: -0.07em;
+  line-height: 1.08;
+}
+
+.section-headings1 > p:not(.eyebrow) {
+  max-width: 470px;
+  margin-bottom: 26px;
+  color: #6f726a;
+  font-size: 0.96rem;
+  line-height: 1.85;
+}
+
+.project-image {
+  overflow: hidden;
+  background: #d7ddcf;
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.35;
+  object-fit: cover;
+  transition: transform 300ms ease;
+}
+
+.project-image:hover img {
+  transform: scale(1.03);
+}
+
+@media (max-width: 760px) {
+  .my-projects .container1 {
+    width: min(100% - 40px, 560px);
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+}
+
+@media (max-width: 420px) {
+  .my-projects .container1 {
+    width: calc(100% - 32px);
+  }
+}
