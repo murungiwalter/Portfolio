@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of MURUNGI WALTER, a designer and developer creating thoughtful digital experiences.">
+  <title>MURUNGI WALTER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="MURUNGI WALTER, home">mw<span>.</span></a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Replace the sample name, introduction, and background photo with your own. -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR SELECT PROJECTS</p>
+        <h1 id="hero-title">A little bit about<br>me<br><span class="accent-text">.</span></h1>
+        <p class="hero-intro">Hi, I’m MURUNGI WALTER — a designer and developer making digital things feel a little more human.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#about">Learn more <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#contact">Have a project in mind? <span aria-hidden="true">↗</span></a>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> SCROLL TO LEARN MORE</a>
+      </div>
+      <p class="hero-caption">DESIGN · DEVELOPMENT · GOOD IDEAS</p>
+    </section>
+
+    <!-- About -->
+    <section class="about section-space" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-dark">A LITTLE ABOUT ME</p>
+          <h2 id="about-title">Curious by nature.<br><span class="muted-text">Thoughtful by design.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="portrait-wrap">
+            <img
+              class="portrait"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3Vj-1UQDD-m7MUJtm12oTTHxbFNI71k0cBJPbrehGQ_QI-fcWAGcuygM&s=10"
+              alt="Portrait of MURUNGI WALTER"
+              loading="lazy"
+            >
+            <div class="portrait-note"><span aria-hidden="true">✳</span> NICE TO MEET YOU</div>
+          </div>
+          <div class="about-copy">
+            <p class="intro-copy">I’m a creative problem-solver who loves turning big ideas into clear, useful, and beautiful experiences AND ALSO A DANCER BY TALENT.</p>
+            <p>I bring design and development together to make work that feels considered from the first sketch to the final detail. I believe the best projects start with listening, a little curiosity, and a good cup of coffee.</p>
+            <p>When I’m away from my screen, you’ll probably find me exploring a new place, taking photos, or collecting ideas for what to make next.</p>
+            <div class="about-details">
+              <div><span class="detail-label">BASED IN</span><span>Nairobi, Kenya</span></div>
+              <div><span class="detail-label">FOCUS</span><span>Design · Development</span></div>
+            </div>
+            <a class="underlined-link" href="#contact">Let’s create something <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section-space" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">YOUR NEXT IDEA STARTS HERE</p>
+          <h2 id="contact-title">Let’s make<br>something <span class="accent-text">matter.</span></h2>
+          <p>Have a project, a question, or just want to say hello? I’d love to hear from you.</p>
+          <a class="contact-email" href="mailto:hello@murungiwalter.com">hello@murungiwalter.com <span aria-hidden="true">↗</span></a>
+          <p class="contact-location"><span class="status-dot"></span> Based in Nairobi, Kenya · Working everywhere</p>
+        </div>
+        <form class="contact-form" action="mailto:hello@murungiwalter.com" method="post" enctype="text/plain">
+          <p class="form-note">Send me a note and let’s get the conversation started.</p>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="MURUNGI WALTER" autocomplete="name" required>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="murungiwalter49@gmail.com" autocomplete="email" required>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell me a little about what you have in mind..." required></textarea>
+          <button class="button button-primary form-submit" type="submit">Send message <span aria-hidden="true">↗</span></button>
+          <p class="form-hint">The form opens your email app. Replace the sample email address with yours before publishing.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home" aria-label="Back to top">mw<span>.</span></a>
+      <p>Made with care · © <span id="year">2026</span> MURUNGI WALTER</p>
+      <a class="back-to-top" href="#home">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
